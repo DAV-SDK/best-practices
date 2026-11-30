@@ -1,6 +1,6 @@
 [
   {
-    "repo": "LLNL/zfp",
+    "repo": "llnl/zfp",
     "branch": "staging",
     "stack": "DAV",
     "corsa": "llnl/zfp"
